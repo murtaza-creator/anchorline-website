@@ -83,6 +83,13 @@
   </url>
 
   <url>
+    <loc>https://anchorline.in/broadloom</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
     <loc>https://anchorline.in/hospitality</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
