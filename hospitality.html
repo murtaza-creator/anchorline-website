@@ -571,10 +571,10 @@ document.getElementById('hospitalityForm').addEventListener('submit', async func
   const consent      = form.consent.checked;
   const products     = [...form.querySelectorAll('[name=products]:checked')].map(i => i.value);
 
-  function showError(text) {
+  function showError(text, scrollTarget) {
     msg.textContent = text;
     msg.className = 'form-msg error show';
-    msg.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    (scrollTarget || msg).scrollIntoView({ behavior: 'smooth', block: 'center' });
   }
 
   if (!name)            return showError('Please enter your name.');
@@ -584,7 +584,7 @@ document.getElementById('hospitalityForm').addEventListener('submit', async func
   if (!project_name)    return showError('Please enter the project name.');
   if (!hotel_name)      return showError('Please enter the hotel name.');
   if (!city)            return showError('Please enter your city.');
-  if (!products.length) return showError('Please select at least one product.');
+  if (!products.length) return showError('Please tick at least one product below.', form.querySelector('[name=products]'));
   if (!timeline)        return showError('Please enter your project timeline.');
   if (!consent)         return showError('Please accept the privacy policy to continue.');
 
