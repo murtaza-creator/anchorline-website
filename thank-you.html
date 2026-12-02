@@ -13,6 +13,14 @@
   gtag('js', new Date());
   gtag('config', 'AW-18221706587');
 </script>
+<!-- Event snippet for Contact conversion page -->
+<script>
+  gtag('event', 'conversion', {
+    'send_to': 'AW-18221706587/gT92CO-25LscENVa5PbD',
+    'value': 1.0,
+    'currency': 'INR'
+  });
+</script>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -97,7 +105,7 @@ footer{background:linear-gradient(135deg,var(--ink) 0%,#0D1C55 100%);padding:24p
 document.addEventListener('click', function(e) {
   var el = e.target.closest('a');
   if (el && el.href && (el.href.indexOf('wa.me') !== -1 || el.href.indexOf('whatsapp.com') !== -1)) {
-    gtag('event', 'conversion', {'send_to': 'AW-18221706587/gT92C0-25LscENva5PBD'});
+    gtag('event', 'conversion', {'send_to': 'AW-18221706587/gT92CO-25LscENVa5PbD'});
   }
 });
 </script>
