@@ -593,14 +593,9 @@ document.getElementById('hospitalityForm').addEventListener('submit', async func
   btn.disabled = true;
 
   const fd = new FormData(form);
-  // Map hospitality fields to designers-Worker field names
-  products.forEach(p => fd.append('what_you_need', p));
-  fd.append('studio_web', hotel_name.toLowerCase().replace(/\s+/g, '-') + '.hotel');
-  fd.append('size_qty', form.room_count?.value?.trim() || 'N/A');
-  fd.append('deadline', timeline);
 
   try {
-    const res = await fetch('https://anchorline-designer-form.murtaza-13f.workers.dev/submit', {
+    const res = await fetch('https://anchorline-hospitality-form.murtaza-13f.workers.dev/submit', {
       method: 'POST',
       body: fd,
     });
