@@ -198,7 +198,7 @@ nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.97);backdrop-
 <nav>
   <a href="/" class="nav-logo">
     <span class="logo-main">Anchorline</span>
-    <span class="logo-sub">Mumbai · Trade supply for architects and designers</span>
+    <span class="logo-sub">Mumbai · Flooring supply for hospitality &amp; interiors</span>
   </a>
   <ul class="nav-links">
     <li><a href="/#products">Products</a></li>
@@ -237,7 +237,7 @@ nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.97);backdrop-
       <span class="hero-badge">Dye-lot consistency</span>
       <span class="hero-badge">Pan-India delivery</span>
     </div>
-    <p class="hero-social-proof">Supplying hospitality projects across Mumbai, Pune and Goa.</p>
+    <p class="hero-social-proof">Supplying hospitality projects across India — Mumbai, Pune, Goa, Delhi, Hyderabad, Bangalore and beyond.</p>
   </div>
   <div class="hero-image">
     <img src="/images/hero-reception.jpg" alt="Luxury hotel lobby with custom carpet — Anchorline" loading="eager" fetchpriority="high">
@@ -387,9 +387,9 @@ nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.97);backdrop-
             <input class="form-input" type="text" id="name" name="name" placeholder="Rahul Mehta" autocomplete="name" required>
           </div>
           <div class="form-group">
-            <label class="form-label" for="role">Your role <span class="req">*</span></label>
-            <select class="form-select" id="role" name="role" required>
-              <option value="">Select role</option>
+            <label class="form-label" for="role">Your role</label>
+            <select class="form-select" id="role" name="role">
+              <option value="">Select role (optional)</option>
               <option>Hotel Procurement</option>
               <option>FF&amp;E Consultant</option>
               <option>Project Manager</option>
@@ -417,8 +417,8 @@ nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.97);backdrop-
         <div style="font-family:var(--mono);font-size:.6rem;letter-spacing:.15em;text-transform:uppercase;color:var(--light);border-bottom:1px solid var(--sand);padding-bottom:10px;margin-bottom:20px">02 · Hotel & project details</div>
         <div class="form-row">
           <div class="form-group">
-            <label class="form-label" for="project_name">Project name <span class="req">*</span></label>
-            <input class="form-input" type="text" id="project_name" name="project_name" placeholder="Grand Hyatt Renovation" required>
+            <label class="form-label" for="project_name">Project name</label>
+            <input class="form-input" type="text" id="project_name" name="project_name" placeholder="e.g. Grand Hyatt Renovation (optional)">
           </div>
           <div class="form-group">
             <label class="form-label" for="hotel_name">Hotel name <span class="req">*</span></label>
@@ -580,8 +580,6 @@ document.getElementById('hospitalityForm').addEventListener('submit', async func
   if (!name)            return showError('Please enter your name.');
   if (!phone)           return showError('Please enter your phone or WhatsApp number.');
   if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return showError('Email address looks invalid.');
-  if (!role)            return showError('Please select your role.');
-  if (!project_name)    return showError('Please enter the project name.');
   if (!hotel_name)      return showError('Please enter the hotel name.');
   if (!city)            return showError('Please enter your city.');
   if (!products.length) return showError('Please tick at least one product below.', form.querySelector('[name=products]'));
