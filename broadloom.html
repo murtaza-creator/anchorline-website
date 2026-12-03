@@ -172,12 +172,13 @@ nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.97);backdrop-
 <nav>
   <a href="/" class="nav-logo">
     <span class="logo-main">Anchorline</span>
-    <span class="logo-sub">Mumbai · Trade supply for architects and designers</span>
+    <span class="logo-sub">Mumbai · Broadloom carpet from ready stock</span>
   </a>
   <ul class="nav-links">
     <li><a href="/#products">Products</a></li>
     <li><a href="/#about">About</a></li>
     <li><a href="/#contact">Contact</a></li>
+    <li><a href="/hospitality" style="color:var(--terracotta);opacity:1">Hospitality</a></li>
     <li><a href="/designers" style="color:var(--terracotta);opacity:1">For Designers</a></li>
     <li><a href="/broadloom" style="color:var(--terracotta);opacity:1">Broadloom &amp; Roll</a></li>
   </ul>
@@ -210,6 +211,7 @@ nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.97);backdrop-
       <span class="hero-badge">Sample before order</span>
     </div>
     <a href="#request" class="hero-cta">Request a sample →</a>
+    <p style="font-family:var(--mono);font-size:.62rem;letter-spacing:.08em;color:rgba(196,168,130,.75);margin-top:20px">Supplied to hospitality projects and design studios across India — Mumbai, Pune, Goa, Delhi, Hyderabad, Bangalore and beyond.</p>
   </div>
 </div>
 
@@ -449,10 +451,10 @@ nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.97);backdrop-
   <p class="cta-body">Drop us the collection names or just say "send me the range" — we'll dispatch samples within 48 hours and follow up with pricing and availability.</p>
   <div class="cta-buttons">
     <a id="waBtn" href="#" class="btn-primary" target="_blank" rel="noopener"
-       onclick="gtag('event','whatsapp_broadloom',{'event_category':'Broadloom','event_label':'WhatsApp Sample Request'})">
+       onclick="fetch('https://anchorline-hospitality-form.murtaza-13f.workers.dev/whatsapp-click',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({source:'broadloom'})}).catch(()=>{});gtag('event','whatsapp_broadloom',{'event_category':'Broadloom','event_label':'WhatsApp Sample Request'});gtag('event','conversion',{'send_to':'AW-18221706587/gT92CO-25LscENVa5PbD'})">
       WhatsApp us now →
     </a>
-    <a href="mailto:info@anchorline.in?subject=Broadloom%20Sample%20Request&body=Hi%2C%20I%27d%20like%20samples%20of%20the%20following%20broadloom%20collections%3A%0A%0A" class="btn-outline">Email a request →</a>
+    <a href="mailto:murtaza@anchorline.in?subject=Broadloom%20Sample%20Request&body=Hi%2C%20I%27d%20like%20samples%20of%20the%20following%20broadloom%20collections%3A%0A%0A" class="btn-outline">Email a request →</a>
   </div>
   <p style="font-family:var(--mono);font-size:.6rem;letter-spacing:.1em;color:rgba(196,168,130,.6);margin-top:24px">+91 93263 25037 · info@anchorline.in · Mumbai</p>
 </div>
