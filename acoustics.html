@@ -202,6 +202,9 @@ nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.97);backdrop-
   .hero-inner{padding:60px 40px 68px}
 }
 @media(max-width:640px){
+  .project-photo-grid-top{grid-template-columns:1fr !important}
+  .project-photo-grid-top > div:first-child{grid-column:span 1 !important}
+  .project-photo-grid-bottom{grid-template-columns:1fr !important}
   nav{padding:0 20px}
   .nav-links{display:none}
   .btn-nav{display:none}
@@ -401,6 +404,42 @@ nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.97);backdrop-
         <div class="app-title">Luxury apartments &amp; penthouses</div>
         <div class="app-body">High-end residential buyers expect quiet. Floor-to-ceiling acoustic treatment — carpet in living areas, fabric panels in home theatres — is increasingly standard in premium apartment fit-outs.</div>
       </div>
+    </div>
+  </div>
+</div>
+
+<!-- Project reference -->
+<div class="section" style="background:var(--white)">
+  <div class="section-narrow">
+    <div class="eyebrow">Recent Project</div>
+    <h2 class="section-title">Fabric wall panelling — hotel ballroom partition</h2>
+    <p class="section-body">Floor-to-ceiling fabric-wrapped panels on a folding partition system in a large hotel ballroom. Grey polyester fabric, black aluminium framing, installed at full ceiling height using scissor lift access. Supplied and installed.</p>
+    <div class="project-photo-grid-top" style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:36px">
+      <div style="grid-column:span 2;position:relative;overflow:hidden;border-radius:3px;aspect-ratio:4/3">
+        <img src="/images/taj-trees-ballroom.jpg" alt="Hotel ballroom with fabric wall panels on folding partition — Anchorline" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block">
+      </div>
+      <div style="display:flex;flex-direction:column;gap:8px">
+        <div style="flex:1;position:relative;overflow:hidden;border-radius:3px">
+          <img src="/images/taj-trees-wall-panel-1.jpg" alt="Fabric wall panel close-up — grey polyester, black aluminium frame" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block">
+        </div>
+        <div style="flex:1;position:relative;overflow:hidden;border-radius:3px">
+          <img src="/images/taj-trees-wall-panel-2.jpg" alt="Fabric wall panel installation detail" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block">
+        </div>
+      </div>
+    </div>
+    <div class="project-photo-grid-bottom" style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px">
+      <div style="position:relative;overflow:hidden;border-radius:3px;aspect-ratio:3/2">
+        <img src="/images/taj-trees-installation-1.jpg" alt="Fabric wall panel installation — scissor lift, full ceiling height" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block">
+      </div>
+      <div style="position:relative;overflow:hidden;border-radius:3px;aspect-ratio:3/2">
+        <img src="/images/taj-trees-installation-2.jpg" alt="Fabric panel installation team — upper section fitting" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block">
+      </div>
+    </div>
+    <div style="margin-top:20px;display:flex;gap:24px;flex-wrap:wrap">
+      <span style="font-family:var(--mono);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--light)">Surface: Wall panels</span>
+      <span style="font-family:var(--mono);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--light)">Space: Hotel ballroom</span>
+      <span style="font-family:var(--mono);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--light)">City: Mumbai</span>
+      <span style="font-family:var(--mono);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--light)">Fabric: Grey polyester, black frame</span>
     </div>
   </div>
 </div>
